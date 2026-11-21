@@ -1,4 +1,4 @@
-// Vencord b983edb
+// Vencord 95e8492
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
