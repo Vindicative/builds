@@ -1,4 +1,4 @@
-// Vencord 4449b08
+// Vencord cf77437
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
