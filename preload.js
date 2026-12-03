@@ -1,4 +1,4 @@
-// Vencord cf77437
+// Vencord c7760d2
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
