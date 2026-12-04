@@ -1,4 +1,4 @@
-// Vencord c7760d2
+// Vencord 617c22a
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
