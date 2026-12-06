@@ -1,4 +1,4 @@
-// Vencord 617c22a
+// Vencord e41a144
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
