@@ -1,4 +1,4 @@
-// Vencord e41a144
+// Vencord acbfd34
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
