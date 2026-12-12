@@ -1,4 +1,4 @@
-// Vencord a72b1c0
+// Vencord c9ff374
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
