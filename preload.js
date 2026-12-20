@@ -1,4 +1,4 @@
-// Vencord f212daf
+// Vencord 741dc78
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
