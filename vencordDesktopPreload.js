@@ -1,4 +1,4 @@
-// Vencord 2a426d1
+// Vencord c2dfcde
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
