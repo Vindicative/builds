@@ -1,4 +1,4 @@
-// Vencord c2dfcde
+// Vencord 0cf4353
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
